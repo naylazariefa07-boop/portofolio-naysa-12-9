@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="id" class="h-full scroll-smooth">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Naysha Zahra Ariefa - Penulis, Seniman, dan Pemanah">
+  <meta name="keywords" content="Naysha Zahra Ariefa, portfolio, penulis, seniman, panahan, melukis">
+  <meta name="author" content="Naysha Zahra Ariefa">
+  <title>Naysha Zahra Ariefa | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --bg-primary: #FFFEF7;
+      --bg-secondary: #FDF8F3;
+      --text-primary: #3D2314;
+      --accent-primary: #D4A574;
+      --accent-secondary: #E8C4B8;
+    }
+    
+    .dark {
+      --bg-primary: #1A1512;
+      --bg-secondary: #2D2420;
+      --text-primary: #F5EDE6;
+      --accent-primary: #D4A574;
+      --accent-secondary: #8B6F5C;
+    }
+    
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      transition: all 0.3s ease;
+    }
+    
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    .font-body {
+      font-family: 'Lora', serif;
+    }
+    
+    .bg-primary { background-color: var(--bg-primary); }
+    .bg-secondary { background-color: var(--bg-secondary); }
+    .text-primary { color: var(--text-primary); }
+    .accent-primary { color: var(--accent-primary); }
+    .bg-accent { background-color: var(--accent-primary); }
+    .bg-accent-secondary { background-color: var(--accent-secondary); }
+    
+    .gradient-warm {
+      background: linear-gradient(135deg, #FDF8F3 0%, #F5E6D8 50%, #E8C4B8 100%);
+    }
+    
+    .dark .gradient-warm {
+      background: linear-gradient(135deg, #2D2420 0%, #3D2D24 50%, #4A3728 100%);
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    
+    @keyframes pulse-soft {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+    
+    .animate-fade-in-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+    
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+    
+    .animate-pulse-soft {
+      animation: pulse-soft 3s ease-in-out infinite;
+    }
+    
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    .delay-500 { animation-delay: 0.5s; }
+    
+    .skill-bar {
+      background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+      transition: width 1.5s ease-out;
+    }
+    
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(61, 35, 20, 0.15);
+    }
+    
+    .dark .card-hover:hover {
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent-primary);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .scroll-indicator {
+      animation: bounce 2s infinite;
+    }
+    
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-10px); }
+      60% { transform: translateY(-5px); }
+    }
+    
+    .parallax-bg {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    
+    .chatbot-bubble {
+      animation: pulse-soft 2s ease-in-out infinite;
+    }
+    
+    .filter-btn.active {
+      background-color: var(--accent-primary);
+      color: white;
+    }
+    
+    .counter-number {
+      font-variant-numeric: tabular-nums;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: var(--accent-primary);
+      border-radius: 4px;
+    }
+    
+    .section-reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease-out;
+    }
+    
+    .section-reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+ </head>
+ <body class="h-full overflow-auto">
+  <div id="app-wrapper" class="min-h-full w-full bg-primary"><!-- Navbar -->
+   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-primary/95 backdrop-blur-sm border-b border-[var(--accent-secondary)]/30 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-16 md:h-20"><a href="#home" class="font-display text-xl md:text-2xl font-semibold text-primary tracking-wide"> Naysha<span class="accent-primary">.</span> </a> <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-8"><a href="#home" class="nav-link font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors">Beranda</a> <a href="#about" class="nav-link font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors">Tentang</a> <a href="#portfolio" class="nav-link font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors">Portofolio</a> <a href="#cv" class="nav-link font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors">CV</a> <a href="#contact" class="nav-link font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors">Kontak</a>
+      </div>
+      <div class="flex items-center space-x-4"><!-- Dark Mode Toggle --> <button id="theme-toggle" class="p-2 rounded-full bg-secondary hover:bg-accent-secondary transition-all duration-300" aria-label="Toggle dark mode">
+        <svg id="sun-icon" class="w-5 h-5 text-primary hidden" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+        <svg id="moon-icon" class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+        </svg></button> <!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-secondary transition-colors" aria-label="Open menu">
+        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg></button>
+      </div>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-primary border-t border-[var(--accent-secondary)]/30">
+     <div class="px-4 py-4 space-y-3"><a href="#home" class="block font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors py-2">Beranda</a> <a href="#about" class="block font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors py-2">Tentang</a> <a href="#portfolio" class="block font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors py-2">Portofolio</a> <a href="#cv" class="block font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors py-2">CV</a> <a href="#contact" class="block font-body text-sm tracking-wider text-primary hover:accent-primary transition-colors py-2">Kontak</a>
+     </div>
+    </div>
+   </nav><!-- Sidebar -->
+   <aside class="fixed left-0 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col items-center space-y-4 px-4">
+    <div class="w-px h-16 bg-[var(--accent-primary)]/40"></div><a href="https://instagram.com/shazhriefn" target="_blank" rel="noopener noreferrer" class="p-2 text-primary hover:accent-primary transition-colors" aria-label="Instagram">
+     <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+     </svg></a> <a href="mailto:naylanaysha1@gmail.com" class="p-2 text-primary hover:accent-primary transition-colors" aria-label="Email">
+     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+     </svg></a>
+    <div class="w-px h-16 bg-[var(--accent-primary)]/40"></div>
+   </aside><!-- Hero Section -->
+   <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+    <div class="absolute inset-0 gradient-warm opacity-60"></div><!-- Decorative Elements -->
+    <div class="absolute top-20 right-10 opacity-20 animate-float">
+     <svg width="120" height="120" viewbox="0 0 120 120" fill="none" class="text-[var(--accent-primary)]"><!-- Palette --> <ellipse cx="60" cy="65" rx="45" ry="35" stroke="currentColor" stroke-width="2" fill="none" /> <circle cx="35" cy="55" r="8" fill="#E8C4B8" /> <circle cx="50" cy="45" r="6" fill="#D4A574" /> <circle cx="70" cy="45" r="6" fill="#C9A88E" /> <circle cx="85" cy="55" r="8" fill="#8B6F5C" /> <circle cx="75" cy="70" r="5" fill="#F5E6D8" /> <ellipse cx="25" cy="65" rx="8" ry="12" fill="var(--bg-primary)" stroke="currentColor" stroke-width="1" />
+     </svg>
+    </div>
+    <div class="absolute bottom-32 left-10 opacity-20 animate-float delay-200">
+     <svg width="150" height="40" viewbox="0 0 150 40" fill="none" class="text-[var(--accent-primary)]"><!-- Arrow --> <line x1="0" y1="20" x2="130" y2="20" stroke="currentColor" stroke-width="2" /> <polygon points="130,20 115,12 115,28" fill="currentColor" /> <ellipse cx="8" cy="20" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.5" /> <!-- Feathers --> <path d="M15 15 Q25 20 15 25" stroke="currentColor" stroke-width="1" fill="none" /> <path d="M20 13 Q32 20 20 27" stroke="currentColor" stroke-width="1" fill="none" />
+     </svg>
+    </div>
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+     <p class="font-body text-sm tracking-[0.3em] uppercase accent-primary mb-4 animate-fade-in-up opacity-0">Portfolio</p>
+     <h1 id="hero-title" class="font-display text-4xl sm:text-5xl md:text-7xl font-semibold text-primary leading-tight mb-6 animate-fade-in-up opacity-0 delay-100">Aku, Goresan warna,<br><span class="italic accent-primary">dan bidikan itu.</span></h1>
+     <div class="flex justify-center items-center space-x-8 my-10 animate-fade-in-up opacity-0 delay-200"><!-- Arrow Illustration -->
+      <svg width="100" height="30" viewbox="0 0 100 30" class="text-[var(--accent-primary)]"><line x1="5" y1="15" x2="80" y2="15" stroke="currentColor" stroke-width="2" /> <polygon points="80,15 70,10 70,20" fill="currentColor" /> <circle cx="8" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.5" /> <path d="M15 10 Q22 15 15 20" stroke="currentColor" stroke-width="1" fill="none" />
+      </svg><span class="text-2xl accent-primary">&amp;</span> <!-- Palette Illustration -->
+      <svg width="60" height="50" viewbox="0 0 60 50" class="text-[var(--accent-primary)]"><ellipse cx="30" cy="28" rx="25" ry="18" stroke="currentColor" stroke-width="2" fill="none" /> <circle cx="18" cy="22" r="5" fill="#E8C4B8" /> <circle cx="30" cy="18" r="4" fill="#D4A574" /> <circle cx="42" cy="22" r="5" fill="#8B6F5C" /> <circle cx="38" cy="34" r="3" fill="#C9A88E" /> <ellipse cx="12" cy="28" rx="5" ry="8" fill="var(--bg-primary)" stroke="currentColor" />
+      </svg>
+     </div>
+     <p class="font-body text-lg md:text-xl text-primary/70 max-w-2xl mx-auto mb-10 animate-fade-in-up opacity-0 delay-300">Selamat datang di dunia saya — tempat ketenangan bertemu kreativitas</p><a href="#about" class="inline-flex items-center space-x-2 bg-accent text-white px-8 py-3 rounded-full font-body text-sm tracking-wider hover:opacity-90 transition-all duration-300 animate-fade-in-up opacity-0 delay-400"> <span>Jelajahi</span>
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg></a>
+    </div><!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator">
+     <div class="w-6 h-10 rounded-full border-2 border-[var(--accent-primary)] flex justify-center pt-2">
+      <div class="w-1 h-3 bg-accent rounded-full animate-pulse-soft"></div>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-20 md:py-32 bg-secondary section-reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="font-body text-sm tracking-[0.3em] uppercase accent-primary mb-3">Tentang Saya</p>
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-primary">Naysha Zahra Ariefa</h2>
+     </div>
+     <div class="grid lg:grid-cols-2 gap-12 items-center"><!-- Profile Image / Illustration -->
+      <div class="relative">
+       <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-br from-[#E8C4B8] to-[#D4A574] flex items-center justify-center"><!-- Artistic Illustration -->
+        <svg viewbox="0 0 300 350" class="w-full h-full p-8"><!-- Background circle --> <circle cx="150" cy="160" r="100" fill="var(--bg-primary)" opacity="0.3" /> <!-- Bow --> <path d="M80 100 Q150 50 220 100" stroke="#3D2314" stroke-width="4" fill="none" /> <line x1="80" y1="100" x2="220" y2="100" stroke="#8B6F5C" stroke-width="1.5" /> <!-- Arrow in bow --> <line x1="150" y1="100" x2="150" y2="200" stroke="#3D2314" stroke-width="2" /> <polygon points="150,200 145,185 155,185" fill="#3D2314" /> <!-- Paint brushes --> <rect x="180" y="220" width="8" height="80" rx="2" fill="#8B6F5C" /> <path d="M180 220 Q184 200 188 220" fill="#E8C4B8" /> <rect x="200" y="230" width="6" height="70" rx="2" fill="#C9A88E" /> <path d="M200 230 Q203 215 206 230" fill="#D4A574" /> <!-- Paint palette --> <ellipse cx="120" cy="280" rx="50" ry="35" fill="var(--bg-primary)" stroke="#3D2314" stroke-width="2" /> <circle cx="95" cy="270" r="10" fill="#E8C4B8" /> <circle cx="115" cy="260" r="8" fill="#D4A574" /> <circle cx="140" cy="265" r="9" fill="#8B6F5C" /> <circle cx="130" cy="290" r="7" fill="#C9A88E" /> <ellipse cx="80" cy="280" rx="10" ry="15" fill="var(--bg-secondary)" /> <!-- Decorative elements --> <circle cx="250" cy="80" r="4" fill="#D4A574" opacity="0.6" /> <circle cx="50" cy="150" r="3" fill="#E8C4B8" opacity="0.6" /> <circle cx="260" cy="200" r="5" fill="#8B6F5C" opacity="0.4" />
+        </svg>
+       </div><!-- Counter Badge -->
+       <div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-2xl shadow-xl">
+        <div class="text-center"><span id="artwork-counter" class="font-display text-4xl font-bold accent-primary counter-number">0</span>
+         <p class="font-body text-xs text-primary/70 mt-1">Karya Lukis</p>
+        </div>
+       </div>
+      </div><!-- Bio Content -->
+      <div class="space-y-6">
+       <p id="bio-text" class="font-body text-lg leading-relaxed text-primary/80">Saya Naysha Zahra Ariefa, seseorang yang menyukai keheningan di balik tarikan busur dan kedalaman di setiap sapuan warna. Bagi saya, panahan dan melukis adalah cara untuk bercerita tanpa suara, tentang bagaimana fokus bertemu dengan rasa, dan bagaimana ketenangan menciptakan sebuah karya.</p><!-- Skill Bars -->
+       <div class="space-y-6 pt-6">
+        <h3 class="font-display text-xl font-semibold text-primary mb-4">Kemampuan</h3>
+        <div class="space-y-4">
+         <div>
+          <div class="flex justify-between mb-2"><span class="font-body text-sm text-primary">Memanah</span> <span class="font-body text-sm accent-primary">80%</span>
+          </div>
+          <div class="h-2 bg-[var(--accent-secondary)]/30 rounded-full overflow-hidden">
+           <div class="skill-bar h-full rounded-full" style="width: 0%" data-width="80"></div>
+          </div>
+         </div>
+         <div>
+          <div class="flex justify-between mb-2"><span class="font-body text-sm text-primary">Melukis</span> <span class="font-body text-sm accent-primary">90%</span>
+          </div>
+          <div class="h-2 bg-[var(--accent-secondary)]/30 rounded-full overflow-hidden">
+           <div class="skill-bar h-full rounded-full" style="width: 0%" data-width="90"></div>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="flex flex-wrap gap-4 pt-4"><a href="#cv" class="inline-flex items-center space-x-2 bg-accent text-white px-6 py-3 rounded-full font-body text-sm tracking-wider hover:opacity-90 transition-all"> <span>Lihat CV</span>
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+         </svg></a> <a href="#contact" class="inline-flex items-center space-x-2 border-2 border-[var(--accent-primary)] text-primary px-6 py-3 rounded-full font-body text-sm tracking-wider hover:bg-accent hover:text-white transition-all"> <span>Hubungi Saya</span> </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Portfolio Section -->
+   <section id="portfolio" class="py-20 md:py-32 bg-primary section-reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-12">
+      <p class="font-body text-sm tracking-[0.3em] uppercase accent-primary mb-3">Portofolio</p>
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-primary">Karya &amp; Aktivitas</h2>
+     </div><!-- Filter Buttons -->
+     <div class="flex justify-center gap-4 mb-12"><button class="filter-btn active px-6 py-2 rounded-full font-body text-sm tracking-wider border-2 border-[var(--accent-primary)] transition-all" data-filter="all"> Semua </button> <button class="filter-btn px-6 py-2 rounded-full font-body text-sm tracking-wider border-2 border-[var(--accent-primary)] text-primary hover:bg-accent hover:text-white transition-all" data-filter="karya"> Karya </button> <button class="filter-btn px-6 py-2 rounded-full font-body text-sm tracking-wider border-2 border-[var(--accent-primary)] text-primary hover:bg-accent hover:text-white transition-all" data-filter="aktivitas"> Aktivitas </button>
+     </div><!-- Portfolio Grid -->
+     <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><!-- Karya Items -->
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="karya">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#E8C4B8] to-[#D4A574] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-80"><rect x="10" y="10" width="80" height="60" rx="2" fill="var(--bg-primary)" stroke="#3D2314" stroke-width="1" /> <circle cx="35" cy="35" r="12" fill="#E8C4B8" /> <path d="M25 55 L45 35 L65 50 L85 30" stroke="#D4A574" stroke-width="2" fill="none" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Lukisan Pemandangan</h3>
+        <p class="font-body text-sm text-primary/70">Eksplorasi warna alam dalam kanvas</p>
+       </div>
+      </div>
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="karya">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#D4A574] to-[#8B6F5C] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-80"><rect x="10" y="10" width="80" height="60" rx="2" fill="var(--bg-primary)" stroke="#3D2314" stroke-width="1" /> <ellipse cx="50" cy="40" rx="25" ry="20" fill="none" stroke="#8B6F5C" stroke-width="2" /> <circle cx="45" cy="35" r="3" fill="#3D2314" /> <circle cx="55" cy="35" r="3" fill="#3D2314" /> <path d="M45 48 Q50 52 55 48" stroke="#3D2314" stroke-width="1.5" fill="none" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Potret Abstrak</h3>
+        <p class="font-body text-sm text-primary/70">Mengekspresikan emosi melalui bentuk</p>
+       </div>
+      </div>
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="karya">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#C9A88E] to-[#E8C4B8] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-80"><rect x="10" y="10" width="80" height="60" rx="2" fill="var(--bg-primary)" stroke="#3D2314" stroke-width="1" /> <path d="M30 60 L40 40 L50 50 L60 30 L70 45 L80 35" stroke="#D4A574" stroke-width="2" fill="none" /> <circle cx="30" cy="25" r="8" fill="#E8C4B8" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Harmoni Warna</h3>
+        <p class="font-body text-sm text-primary/70">Permainan gradasi dan kontras</p>
+       </div>
+      </div><!-- Aktivitas Items -->
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="aktivitas">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#8B6F5C] to-[#3D2314] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-90"><!-- Archery target --> <circle cx="50" cy="40" r="25" fill="none" stroke="#E8C4B8" stroke-width="2" /> <circle cx="50" cy="40" r="18" fill="none" stroke="#D4A574" stroke-width="2" /> <circle cx="50" cy="40" r="10" fill="none" stroke="#E8C4B8" stroke-width="2" /> <circle cx="50" cy="40" r="4" fill="#D4A574" /> <!-- Arrow --> <line x1="50" y1="40" x2="75" y2="15" stroke="#F5E6D8" stroke-width="2" /> <polygon points="75,15 70,22 78,20" fill="#F5E6D8" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Latihan Panahan</h3>
+        <p class="font-body text-sm text-primary/70">Melatih fokus dan ketenangan jiwa</p>
+       </div>
+      </div>
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="aktivitas">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#E8C4B8] to-[#C9A88E] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-80"><!-- Book/Writing --> <rect x="20" y="15" width="60" height="50" rx="2" fill="var(--bg-primary)" stroke="#3D2314" stroke-width="1" /> <line x1="50" y1="15" x2="50" y2="65" stroke="#3D2314" stroke-width="1" /> <line x1="25" y1="25" x2="45" y2="25" stroke="#D4A574" stroke-width="1" /> <line x1="25" y1="32" x2="45" y2="32" stroke="#D4A574" stroke-width="1" /> <line x1="25" y1="39" x2="42" y2="39" stroke="#D4A574" stroke-width="1" /> <line x1="55" y1="25" x2="75" y2="25" stroke="#D4A574" stroke-width="1" /> <line x1="55" y1="32" x2="75" y2="32" stroke="#D4A574" stroke-width="1" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Lomba Resensi Novel</h3>
+        <p class="font-body text-sm text-primary/70">Juara 2 MTsN 7 Jakarta</p>
+       </div>
+      </div>
+      <div class="portfolio-item card-hover rounded-2xl overflow-hidden bg-secondary" data-category="aktivitas">
+       <div class="aspect-[4/3] bg-gradient-to-br from-[#D4A574] to-[#8B6F5C] flex items-center justify-center">
+        <svg viewbox="0 0 100 80" class="w-2/3 h-2/3 opacity-80"><!-- Medal/Trophy --> <circle cx="50" cy="35" r="20" fill="none" stroke="#F5E6D8" stroke-width="2" /> <polygon points="50,20 53,30 63,30 55,37 58,47 50,41 42,47 45,37 37,30 47,30" fill="#F5E6D8" /> <rect x="45" y="55" width="10" height="15" fill="#E8C4B8" /> <rect x="40" y="65" width="20" height="5" rx="1" fill="#E8C4B8" />
+        </svg>
+       </div>
+       <div class="p-5">
+        <h3 class="font-display text-lg font-semibold text-primary mb-2">Olimpiade Riset</h3>
+        <p class="font-body text-sm text-primary/70">Tingkat Provinsi di MTsN 7 Jakarta</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CV Section -->
+   <section id="cv" class="py-20 md:py-32 bg-secondary section-reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-12">
+      <p class="font-body text-sm tracking-[0.3em] uppercase accent-primary mb-3">Curriculum Vitae</p>
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-primary">Tentang Perjalanan Saya</h2>
+     </div>
+     <div class="bg-primary rounded-3xl p-8 md:p-12 shadow-lg"><!-- About Me -->
+      <div class="mb-10">
+       <h3 class="font-display text-xl font-semibold text-primary mb-4 flex items-center"><span class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-3">
+         <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+         </svg></span> Tentang Saya</h3>
+       <p class="font-body text-primary/80 leading-relaxed pl-11">Saya Naysha Zahra Ariefa, seseorang yang menyukai panahan dan melukis. Saya menikmati proses melatih ketenangan melalui busur dan mengekspresikan ide melalui kanvas. Di sini Anda bisa melihat hasil karya serta dokumentasi kegiatan saya.</p>
+      </div><!-- Education -->
+      <div class="mb-10">
+       <h3 class="font-display text-xl font-semibold text-primary mb-4 flex items-center"><span class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-3">
+         <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+         </svg></span> Pendidikan</h3>
+       <div class="space-y-4 pl-11">
+        <div class="flex items-start"><span class="font-body text-sm accent-primary w-32 flex-shrink-0">2014–2020</span> <span class="font-body text-primary/80">SDN 09 Cibubur</span>
+        </div>
+        <div class="flex items-start"><span class="font-body text-sm accent-primary w-32 flex-shrink-0">2020–2023</span> <span class="font-body text-primary/80">MTsN 7 Jakarta</span>
+        </div>
+        <div class="flex items-start"><span class="font-body text-sm accent-primary w-32 flex-shrink-0">2023–sekarang</span> <span class="font-body text-primary/80">SMAN 1 Subang</span>
+        </div>
+       </div>
+      </div><!-- Experience -->
+      <div class="mb-10">
+       <h3 class="font-display text-xl font-semibold text-primary mb-4 flex items-center"><span class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-3">
+         <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+         </svg></span> Pengalaman</h3>
+       <ul class="space-y-3 pl-11">
+        <li class="font-body text-primary/80 flex items-start"><span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span> Mengikuti komunitas dokter cilik di SDN 09 Cibubur</li>
+        <li class="font-body text-primary/80 flex items-start"><span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span> Mengikuti Olimpiade Sains tingkat SD</li>
+        <li class="font-body text-primary/80 flex items-start"><span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span> Mengikuti Olimpiade Riset tingkat Provinsi di MTsN 7 Jakarta</li>
+        <li class="font-body text-primary/80 flex items-start"><span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span> Mengikuti ekstrakurikuler pencak silat di SMAN 1 Subang</li>
+        <li class="font-body text-primary/80 flex items-start"><span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span> Mengikuti Lomba Resensi Novel di MTsN 7 Jakarta, <strong>Juara 2</strong></li>
+       </ul>
+      </div><!-- Hobbies -->
+      <div class="mb-10">
+       <h3 class="font-display text-xl font-semibold text-primary mb-4 flex items-center"><span class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-3">
+         <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+         </svg></span> Kegemaran</h3>
+       <div class="flex flex-wrap gap-3 pl-11"><span class="px-4 py-2 bg-secondary rounded-full font-body text-sm text-primary">🏹 Memanah</span> <span class="px-4 py-2 bg-secondary rounded-full font-body text-sm text-primary">🎨 Melukis</span> <span class="px-4 py-2 bg-secondary rounded-full font-body text-sm text-primary">✍️ Menulis</span>
+       </div>
+      </div><!-- Contact Info -->
+      <div class="mb-10">
+       <h3 class="font-display text-xl font-semibold text-primary mb-4 flex items-center"><span class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-3">
+         <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+         </svg></span> Kontak</h3>
+       <div class="space-y-3 pl-11"><a href="mailto:naylanaysha1@gmail.com" class="font-body text-primary/80 hover:accent-primary transition-colors flex items-center">
+         <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+         </svg> naylanaysha1@gmail.com </a> <a href="https://instagram.com/shazhriefn" target="_blank" rel="noopener noreferrer" class="font-body text-primary/80 hover:accent-primary transition-colors flex items-center">
+         <svg class="w-4 h-4 mr-2" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+         </svg> @shazhriefn </a>
+       </div>
+      </div><!-- Download CV Button -->
+      <div class="text-center pt-6 border-t border-[var(--accent-secondary)]/30"><button id="download-cv-btn" class="inline-flex items-center space-x-3 bg-accent text-white px-8 py-4 rounded-full font-body text-sm tracking-wider hover:opacity-90 transition-all shadow-lg hover:shadow-xl">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg><span>Unduh CV (PDF)</span> </button>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="py-20 md:py-32 bg-primary section-reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-12">
+      <p class="font-body text-sm tracking-[0.3em] uppercase accent-primary mb-3">Kontak</p>
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-primary">Mari Terhubung</h2>
+     </div>
+     <div class="grid md:grid-cols-2 gap-12"><!-- Contact Info -->
+      <div class="space-y-8">
+       <p class="font-body text-lg text-primary/80 leading-relaxed">Tertarik untuk berkolaborasi atau sekadar berbagi cerita? Jangan ragu untuk menghubungi saya.</p>
+       <div class="space-y-6"><a href="mailto:naylanaysha1@gmail.com" class="flex items-center space-x-4 p-4 bg-secondary rounded-xl hover:shadow-md transition-all group"> <span class="w-12 h-12 bg-accent rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg></span>
+         <div>
+          <p class="font-body text-xs text-primary/50 uppercase tracking-wider">Email</p>
+          <p class="font-body text-primary">naylanaysha1@gmail.com</p>
+         </div></a> <a href="https://instagram.com/shazhriefn" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-4 p-4 bg-secondary rounded-xl hover:shadow-md transition-all group"> <span class="w-12 h-12 bg-accent rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+          <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg></span>
+         <div>
+          <p class="font-body text-xs text-primary/50 uppercase tracking-wider">Instagram</p>
+          <p class="font-body text-primary">@shazhriefn</p>
+         </div></a>
+       </div>
+      </div><!-- Contact Form -->
+      <div class="bg-secondary rounded-2xl p-8">
+       <form id="contact-form" class="space-y-6">
+        <div><label for="contact-name" class="block font-body text-sm text-primary mb-2">Nama</label> <input type="text" id="contact-name" name="name" required class="w-full px-4 py-3 bg-primary border border-[var(--accent-secondary)]/30 rounded-xl font-body text-primary focus:outline-none focus:border-[var(--accent-primary)] transition-colors" placeholder="Nama Anda">
+        </div>
+        <div><label for="contact-email" class="block font-body text-sm text-primary mb-2">Email</label> <input type="email" id="contact-email" name="email" required class="w-full px-4 py-3 bg-primary border border-[var(--accent-secondary)]/30 rounded-xl font-body text-primary focus:outline-none focus:border-[var(--accent-primary)] transition-colors" placeholder="email@contoh.com">
+        </div>
+        <div><label for="contact-message" class="block font-body text-sm text-primary mb-2">Pesan</label> <textarea id="contact-message" name="message" rows="4" required class="w-full px-4 py-3 bg-primary border border-[var(--accent-secondary)]/30 rounded-xl font-body text-primary focus:outline-none focus:border-[var(--accent-primary)] transition-colors resize-none" placeholder="Tulis pesan Anda..."></textarea>
+        </div><button type="submit" id="submit-btn" class="w-full bg-accent text-white py-3 rounded-xl font-body text-sm tracking-wider hover:opacity-90 transition-all flex items-center justify-center space-x-2"> <span>Kirim Pesan</span>
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+         </svg></button>
+        <p id="form-status" class="text-center font-body text-sm hidden"></p>
+       </form>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-secondary py-12 border-t border-[var(--accent-secondary)]/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center"><a href="#home" class="font-display text-2xl font-semibold text-primary tracking-wide mb-4 inline-block"> Naysha<span class="accent-primary">.</span> </a>
+      <div class="flex justify-center space-x-6 mb-6"><a href="mailto:naylanaysha1@gmail.com" class="p-2 text-primary hover:accent-primary transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg></a> <a href="https://instagram.com/shazhriefn" target="_blank" rel="noopener noreferrer" class="p-2 text-primary hover:accent-primary transition-colors">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg></a>
+      </div>
+      <p class="font-body text-sm text-primary/60">©️ 2025 Naysha Zahra Ariefa. Semua hak dilindungi.</p>
+     </div>
+    </div>
+   </footer><!-- Chatbot Button --> <button id="chatbot-btn" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-accent rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition-transform chatbot-bubble">
+    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+    </svg></button> <!-- Chatbot Panel -->
+   <div id="chatbot-panel" class="fixed bottom-24 right-6 z-50 w-80 bg-primary rounded-2xl shadow-2xl hidden overflow-hidden border border-[var(--accent-secondary)]/30">
+    <div class="bg-accent p-4 flex items-center justify-between">
+     <div class="flex items-center space-x-3">
+      <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+       <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+       </svg>
+      </div>
+      <div>
+       <p class="text-white font-display font-semibold">Asisten Naysha</p>
+       <p class="text-white/70 text-xs">Biasanya membalas segera</p>
+      </div>
+     </div><button id="close-chat" class="text-white/70 hover:text-white transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg></button>
+    </div>
+    <div id="chat-messages" class="h-64 overflow-y-auto p-4 space-y-4">
+     <div class="flex items-start space-x-2">
+      <div class="w-8 h-8 bg-accent/20 rounded-full flex items-center justify-center flex-shrink-0"><span class="text-xs">🎨</span>
+      </div>
+      <div class="bg-secondary rounded-xl rounded-tl-none p-3 max-w-[80%]">
+       <p class="font-body text-sm text-primary">Halo! 👋 Selamat datang di portfolio Naysha. Ada yang bisa saya bantu?</p>
+      </div>
+     </div>
+    </div>
+    <div class="p-4 border-t border-[var(--accent-secondary)]/30">
+     <div class="flex space-x-2"><input type="text" id="chat-input" placeholder="Ketik pesan..." class="flex-1 px-4 py-2 bg-secondary rounded-full font-body text-sm text-primary focus:outline-none"> <button id="send-chat" class="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:opacity-90 transition-all">
+       <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+       </svg></button>
+     </div>
+    </div>
+   </div><!-- Toast Notification -->
+   <div id="toast" class="fixed top-24 right-6 z-50 bg-accent text-white px-6 py-3 rounded-xl shadow-lg transform translate-x-full transition-transform duration-300 font-body text-sm"><span id="toast-message"></span>
+   </div>
+  </div>
+  <script>
+    // Default Configuration
+    const defaultConfig = {
+      hero_title: 'Aku, Goresan warna, dan bidikan itu.',
+      bio_text: 'Saya Naysha Zahra Ariefa, seseorang yang menyukai keheningan di balik tarikan busur dan kedalaman di setiap sapuan warna. Bagi saya, panahan dan melukis adalah cara untuk bercerita tanpa suara, tentang bagaimana fokus bertemu dengan rasa, dan bagaimana ketenangan menciptakan sebuah karya.',
+      primary_color: '#D4A574',
+      secondary_color: '#E8C4B8',
+      text_color: '#3D2314',
+      bg_color: '#FFFEF7',
+      surface_color: '#FDF8F3',
+      font_family: 'Playfair Display',
+      font_size: 16
+    };
+    
+    let config = { ...defaultConfig };
+    let messages = [];
+    let currentRecordCount = 0;
+    
+    // Element SDK Implementation
+    async function onConfigChange(cfg) {
+      const heroTitle = document.getElementById('hero-title');
+      const bioText = document.getElementById('bio-text');
+      
+      if (heroTitle) {
+        const title = cfg.hero_title || defaultConfig.hero_title;
+        heroTitle.innerHTML = title.replace(',', ',<br><span class="italic accent-primary">') + '</span>';
+      }
+      
+      if (bioText) {
+        bioText.textContent = cfg.bio_text || defaultConfig.bio_text;
+      }
+      
+      // Apply font
+      const fontFamily = cfg.font_family || defaultConfig.font_family;
+      document.querySelectorAll('.font-display').forEach(el => {
+        el.style.fontFamily = `${fontFamily}, Playfair Display, serif`;
+      });
+      
+      // Apply font size
+      const baseSize = cfg.font_size || defaultConfig.font_size;
+      document.documentElement.style.fontSize = `${baseSize}px`;
+    }
+    
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [
+          {
+            get: () => cfg.bg_color || defaultConfig.bg_color,
+            set: (value) => {
+              config.bg_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ bg_color: value });
+            }
+          },
+          {
+            get: () => cfg.surface_color || defaultConfig.surface_color,
+            set: (value) => {
+              config.surface_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ surface_color: value });
+            }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (value) => {
+              config.text_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => cfg.primary_color || defaultConfig.primary_color,
+            set: (value) => {
+              config.primary_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ primary_color: value });
+            }
+          },
+          {
+            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+            set: (value) => {
+              config.secondary_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ secondary_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => cfg.font_family || defaultConfig.font_family,
+          set: (value) => {
+            config.font_family = value;
+            if (window.elementSdk) window.elementSdk.setConfig({ font_family: value });
+          }
+        },
+        fontSizeable: {
+          get: () => cfg.font_size || defaultConfig.font_size,
+          set: (value) => {
+            config.font_size = value;
+            if (window.elementSdk) window.elementSdk.setConfig({ font_size: value });
+          }
+        }
+      };
+    }
+    
+    function mapToEditPanelValues(cfg) {
+      return new Map([
+        ['hero_title', cfg.hero_title || defaultConfig.hero_title],
+        ['bio_text', cfg.bio_text || defaultConfig.bio_text]
+      ]);
+    }
+    
+    // Data Handler for Contact Form
+    const dataHandler = {
+      onDataChanged(data) {
+        messages = data;
+        currentRecordCount = data.length;
+      }
+    };
+    
+    // Initialize SDKs
+    async function initializeApp() {
+      // Initialize Element SDK
+      if (window.elementSdk) {
+        window.elementSdk.init({
+          defaultConfig,
+          onConfigChange,
+          mapToCapabilities,
+          mapToEditPanelValues
+        });
+        config = window.elementSdk.config || config;
+      }
+      
+      // Initialize Data SDK
+      if (window.dataSdk) {
+        const result = await window.dataSdk.init(dataHandler);
+        if (!result.isOk) {
+          console.error('Failed to initialize Data SDK');
+        }
+      }
+      
+      // Initial render
+      await onConfigChange(config);
+      initializeFeatures();
+    }
+    
+    // Initialize all features
+    function initializeFeatures() {
+      initThemeToggle();
+      initMobileMenu();
+      initPortfolioFilter();
+      initContactForm();
+      initChatbot();
+      initScrollAnimations();
+      initCounter();
+      initSkillBars();
+      initSmoothScroll();
+      initDownloadCV();
+    }
+    
+    // Theme Toggle
+    function initThemeToggle() {
+      const toggle = document.getElementById('theme-toggle');
+      const sunIcon = document.getElementById('sun-icon');
+      const moonIcon = document.getElementById('moon-icon');
+      
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+        sunIcon.classList.remove('hidden');
+        moonIcon.classList.add('hidden');
+      }
+      
+      toggle.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        sunIcon.classList.toggle('hidden');
+        moonIcon.classList.toggle('hidden');
+        localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+      });
+    }
+    
+    // Mobile Menu
+    function initMobileMenu() {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+    
+    // Portfolio Filter
+    function initPortfolioFilter() {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.portfolio-item');
+      
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          items.forEach(item => {
+            if (filter === 'all' || item.dataset.category === filter) {
+              item.style.display = 'block';
+              item.style.animation = 'fadeInUp 0.5s ease-out forwards';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    }
+    
+    // Contact Form
+    function initContactForm() {
+      const form = document.getElementById('contact-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const formStatus = document.getElementById('form-status');
+      
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        if (currentRecordCount >= 999) {
+          showToast('Batas pesan tercapai. Silakan hubungi via email.');
+          return;
+        }
+        
+        const name = document.getElementById('contact-name').value;
+        const email = document.getElementById('contact-email').value;
+        const message = document.getElementById('contact-message').value;
+        
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>';
+        
+        if (window.dataSdk) {
+          const result = await window.dataSdk.create({
+            name,
+            email,
+            message,
+            createdAt: new Date().toISOString()
+          });
+          
+          if (result.isOk) {
+            showToast('Pesan berhasil dikirim! Terima kasih.');
+            form.reset();
+          } else {
+            showToast('Gagal mengirim pesan. Silakan coba lagi.');
+          }
+        } else {
+          showToast('Pesan berhasil dikirim! Terima kasih.');
+          form.reset();
+        }
+        
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Kirim Pesan</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>';
+      });
+    }
+    
+    // Chatbot
+    function initChatbot() {
+      const chatBtn = document.getElementById('chatbot-btn');
+      const chatPanel = document.getElementById('chatbot-panel');
+      const closeChat = document.getElementById('close-chat');
+      const chatInput = document.getElementById('chat-input');
+      const sendChat = document.getElementById('send-chat');
+      const chatMessages = document.getElementById('chat-messages');
+      
+      const responses = {
+        'halo': 'Halo juga! 👋 Ada yang bisa saya bantu tentang portfolio Naysha?',
+        'hai': 'Hai! Senang bertemu denganmu. Mau tahu lebih banyak tentang karya Naysha?',
+        'siapa': 'Saya asisten virtual portfolio Naysha Zahra Ariefa. Naysha adalah seorang yang menyukai panahan dan melukis.',
+        'karya': 'Naysha memiliki 7 karya lukis yang bisa kamu lihat di bagian Portofolio. Scroll ke bawah atau klik menu "Portofolio"!',
+        'kontak': 'Kamu bisa menghubungi Naysha melalui email naylanaysha1@gmail.com atau Instagram @shazhriefn',
+        'cv': 'CV Naysha bisa diunduh di bagian CV. Klik tombol "Unduh CV (PDF)" untuk mengunduhnya.',
+        'panahan': 'Naysha sangat menyukai panahan! Kemampuan memanahnya sudah mencapai 80%. Ini adalah cara untuk melatih fokus dan ketenangan.',
+        'melukis': 'Melukis adalah passion Naysha! Dengan kemampuan 90%, Naysha mengekspresikan ide melalui kanvas.',
+        'default': 'Terima kasih atas pesanmu! Untuk informasi lebih lanjut, silakan jelajahi website ini atau hubungi Naysha langsung melalui form kontak.'
+      };
+      
+      chatBtn.addEventListener('click', () => {
+        chatPanel.classList.toggle('hidden');
+      });
+      
+      closeChat.addEventListener('click', () => {
+        chatPanel.classList.add('hidden');
+      });
+      
+      function addMessage(text, isUser = false) {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `flex items-start space-x-2 ${isUser ? 'flex-row-reverse space-x-reverse' : ''}`;
+        
+        const avatar = document.createElement('div');
+        avatar.className = `w-8 h-8 ${isUser ? 'bg-accent' : 'bg-accent/20'} rounded-full flex items-center justify-center flex-shrink-0`;
+        avatar.innerHTML = isUser ? '<span class="text-white text-xs">👤</span>' : '<span class="text-xs">🎨</span>';
+        
+        const bubble = document.createElement('div');
+        bubble.className = `${isUser ? 'bg-accent text-white rounded-tr-none' : 'bg-secondary text-primary rounded-tl-none'} rounded-xl p-3 max-w-[80%]`;
+        
+        const textP = document.createElement('p');
+        textP.className = 'font-body text-sm';
+        textP.textContent = text;
+        bubble.appendChild(textP);
+        
+        messageDiv.appendChild(avatar);
+        messageDiv.appendChild(bubble);
+        chatMessages.appendChild(messageDiv);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+      
+      function getResponse(input) {
+        const lowerInput = input.toLowerCase();
+        for (const [key, response] of Object.entries(responses)) {
+          if (key !== 'default' && lowerInput.includes(key)) {
+            return response;
+          }
+        }
+        return responses.default;
+      }
+      
+      function sendMessage() {
+        const text = chatInput.value.trim();
+        if (!text) return;
+        
+        addMessage(text, true);
+        chatInput.value = '';
+        
+        setTimeout(() => {
+          addMessage(getResponse(text));
+        }, 800);
+      }
+      
+      sendChat.addEventListener('click', sendMessage);
+      chatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendMessage();
+      });
+    }
+    
+    // Scroll Animations
+    function initScrollAnimations() {
+      const sections = document.querySelectorAll('.section-reveal');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      sections.forEach(section => observer.observe(section));
+    }
+    
+    // Counter Animation
+    function initCounter() {
+      const counter = document.getElementById('artwork-counter');
+      const targetValue = 7;
+      let currentValue = 0;
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const interval = setInterval(() => {
+              currentValue++;
+              counter.textContent = currentValue;
+              if (currentValue >= targetValue) {
+                clearInterval(interval);
+              }
+            }, 150);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      
+      observer.observe(counter.parentElement.parentElement);
+    }
+    
+    // Skill Bars Animation
+    function initSkillBars() {
+      const skillBars = document.querySelectorAll('.skill-bar');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const bar = entry.target;
+            const width = bar.dataset.width;
+            setTimeout(() => {
+              bar.style.width = width + '%';
+            }, 300);
+            observer.unobserve(bar);
+          }
+        });
+      }, { threshold: 0.5 });
+      
+      skillBars.forEach(bar => observer.observe(bar));
+    }
+    
+    // Smooth Scroll
+    function initSmoothScroll() {
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    }
+    
+    // Download CV
+    function initDownloadCV() {
+      const downloadBtn = document.getElementById('download-cv-btn');
+      
+      downloadBtn.addEventListener('click', () => {
+        const cvContent = `
+CURRICULUM VITAE
+
+NAYSHA ZAHRA ARIEFA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TENTANG SAYA
+Saya Naysha Zahra Ariefa, seseorang yang menyukai panahan dan melukis. 
+Saya menikmati proses melatih ketenangan melalui busur dan mengekspresikan 
+ide melalui kanvas.
+
+PENDIDIKAN
+• 2014–2020   SDN 09 Cibubur
+• 2020–2023   MTsN 7 Jakarta
+• 2023–sekarang   SMAN 1 Subang
+
+PENGALAMAN
+• Mengikuti komunitas dokter cilik di SDN 09 Cibubur
+• Mengikuti Olimpiade Sains tingkat SD
+• Mengikuti Olimpiade Riset tingkat Provinsi di MTsN 7 Jakarta
+• Mengikuti ekstrakurikuler pencak silat di SMAN 1 Subang
+• Mengikuti Lomba Resensi Novel di MTsN 7 Jakarta - Juara 2
+
+KEGEMARAN
+• Memanah
+• Melukis
+• Menulis
+
+KEMAMPUAN
+• Memanah: 80%
+• Melukis: 90%
+
+KONTAK
+Email: naylanaysha1@gmail.com
+Instagram: @shazhriefn
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+© 2025 Naysha Zahra Ariefa
+        `;
+        
+        const blob = new Blob([cvContent], { type: 'text/plain' });
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'CV_Naysha_Zahra_Ariefa.txt';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.URL.revokeObjectURL(url);
+        
+        showToast('CV berhasil diunduh!');
+      });
+    }
+    
+    // Toast Notification
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toast-message');
+      
+      toastMessage.textContent = message;
+      toast.classList.remove('translate-x-full');
+      
+      setTimeout(() => {
+        toast.classList.add('translate-x-full');
+      }, 3000);
+    }
+    
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-md');
+      } else {
+        navbar.classList.remove('shadow-md');
+      }
+    });
+    
+    // Initialize app
+    initializeApp();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c8a27faa7fb5d0f',t:'MTc3MDIwNzk4NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
